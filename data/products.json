@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "image": "assets/images/image-waffle-desktop.jpg",
+    "name": "Waffle with Berries",
+    "category": "Waffle",
+    "price": 6.50,
+    "description": "Delicious waffles topped with fresh berries and maple syrup"
+  },
+  {
+    "id": 2,
+    "image": "assets/images/image-creme-brulee-desktop.jpg",
+    "name": "Vanilla Bean Crème Brûlée",
+    "category": "Crème Brûlée",
+    "price": 7.00,
+    "description": "Classic French dessert with vanilla bean custard and caramelized sugar"
+  },
+  {
+    "id": 3,
+    "image": "assets/images/image-macaron-desktop.jpg",
+    "name": "Macaron Mix of Five",
+    "category": "Macaron",
+    "price": 8.00,
+    "description": "Assorted French macarons in five different flavors"
+  },
+  {
+    "id": 4,
+    "image": "assets/images/image-tiramisu-desktop.jpg",
+    "name": "Classic Tiramisu",
+    "category": "Tiramisu",
+    "price": 5.50,
+    "description": "Italian dessert with coffee-soaked ladyfingers and mascarpone cream"
+  },
+  {
+    "id": 5,
+    "image": "assets/images/image-baklava-desktop.jpg",
+    "name": "Pistachio Baklava",
+    "category": "Baklava",
+    "price": 4.00,
+    "description": "Traditional Turkish pastry with layers of phyllo dough and pistachios"
+  },
+  {
+    "id": 6,
+    "image": "assets/images/image-meringue-desktop.jpg",
+    "name": "Lemon Meringue Pie",
+    "category": "Pie",
+    "price": 5.00,
+    "description": "Tangy lemon filling topped with fluffy meringue"
+  },
+  {
+    "id": 7,
+    "image": "assets/images/image-cake-desktop.jpg",
+    "name": "Red Velvet Cake",
+    "category": "Cake",
+    "price": 4.50,
+    "description": "Classic red velvet cake with cream cheese frosting"
+  },
+  {
+    "id": 8,
+    "image": "assets/images/image-brownie-desktop.jpg",
+    "name": "Salted Caramel Brownie",
+    "category": "Brownie",
+    "price": 4.50,
+    "description": "Rich chocolate brownie with salted caramel drizzle"
+  },
+  {
+    "id": 9,
+    "image": "assets/images/image-panna-cotta-desktop.jpg",
+    "name": "Vanilla Panna Cotta",
+    "category": "Panna Cotta",
+    "price": 6.50,
+    "description": "Silky Italian dessert with vanilla bean and berry compote"
+  },
+  {
+    "id": 10,
+    "image": "assets/images/image-waffle-desktop.jpg",
+    "name": "Chocolate Waffle",
+    "category": "Waffle",
+    "price": 7.50,
+    "description": "Rich chocolate waffles with chocolate chips and whipped cream"
+  }
+] 

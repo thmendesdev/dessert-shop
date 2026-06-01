@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧁 Dessert Shop - Delicious Desserts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/images/favicon-32x32.png">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">🧁 Dessert Shop</h1>
+            <p class="header__subtitle">Discover our delicious selection of handcrafted desserts</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="layout">
+                <!-- Products Section -->
+                <section class="products-section">
+                    <h2 class="section-title">Desserts</h2>
+                    <div class="products-grid" id="products-grid">
+                        <!-- Products will be loaded here dynamically -->
+                    </div>
+                </section>
+
+                <!-- Cart Section -->
+                <aside class="cart-section">
+                    <div class="cart-container">
+                        <div class="cart-header">
+                            <h2 class="cart-title">Your Cart (<span id="cart-count">0</span>)</h2>
+                        </div>
+
+                        <div class="cart-content" id="cart-content">
+                            <!-- Empty cart message -->
+                            <div class="cart-empty" id="cart-empty">
+                                <div class="cart-empty-icon">
+                                    <img src="assets/images/illustration-empty-cart.svg" alt="Empty cart" width="96" height="96">
+                                </div>
+                                <p>Your added items will appear here</p>
+                            </div>
+                        </div>
+
+                        <div class="cart-footer" id="cart-footer" style="display: none;">
+                            <div class="cart-total">
+                                <span>Total:</span>
+                                <span class="total-price" id="total-price">$0.00</span>
+                            </div>
+                            <div class="cart-actions">
+                                <button class="btn btn-primary" id="confirm-order" aria-label="Confirm order">
+                                    <img src="assets/images/icon-order-confirmed.svg" alt="" width="20" height="20">
+                                    Confirm Order
+                                </button>
+                                <button class="btn btn-secondary" id="start-new-order" aria-label="Start new order">
+                                    Start New Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Order Confirmed!</h3>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <img src="assets/images/icon-order-confirmed.svg" alt="Order confirmed" width="48" height="48">
+                </div>
+                <p class="success-message">Thank you for your order!</p>
+                <p class="success-subtitle">Your order has been successfully placed.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="close-modal" aria-label="Close modal">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
