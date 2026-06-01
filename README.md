@@ -4,7 +4,7 @@ A responsive dessert shop application with a fully functional shopping cart,
 built with vanilla HTML, CSS, and JavaScript.
 
 ## 🔗 Live Demo
-[View Project](https://seu-link.vercel.app)
+[View Project](https://dessert-shop-thmendesdev.vercel.app)
 
 ## 📸 Preview
 ![Dessert Shop Preview](./preview.png)
